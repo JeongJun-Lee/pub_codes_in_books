@@ -1,6 +1,6 @@
 # 《첫 번째 엔트리 AI & 데이터 실험실》 실습 데이터 (`entry-ai/`)
 
-이 폴더에는 《인터넷 없이 내 손으로 깨치는 첫 번째 엔트리 AI & 데이터 실험실》 교재의 실습 데이터가 있습니다. 인터넷이 없는 교실에서도 데스크톱 엔트리(`[데이터 분석] → [테이블 불러오기] → [파일 올리기]`)에서 바로 열어 실습할 수 있는 CSV 파일 12종이 들어 있습니다. (6장의 텍스트 분류용 클래스별 파일 2종은 `[AI 모델 학습하기]` 학습 창의 각 클래스에서 `파일 올리기`로 엽니다.) 모든 소재는 국가와 문화에 관계없이 이해하고 현지어로 번역하기 쉬운 보편적인 주제로 구성했습니다.
+이 폴더에는 《인터넷 없이 내 손으로 깨치는 첫 번째 엔트리 AI & 데이터 실험실》 교재의 실습 데이터가 있습니다. 인터넷이 없는 교실에서도 데스크톱 엔트리(`[데이터 분석] → [테이블 불러오기] → [파일 올리기]`)에서 바로 열어 실습할 수 있는 CSV 파일 11종이 들어 있습니다. (6장의 텍스트 분류용 클래스별 파일 2종은 `[AI 모델 학습하기]` 학습 창의 각 클래스에서 `파일 올리기`로 엽니다.) 모든 소재는 국가와 문화에 관계없이 이해하고 현지어로 번역하기 쉬운 보편적인 주제로 구성했습니다.
 
 ## 내려받는 방법
 
@@ -14,7 +14,6 @@
 | :--- | :---: | :--- |
 | [`ch06_class1_caring.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch06_class1_caring.csv) | 6장 | `[분류: 텍스트]` 클래스 1 `배려하는말` 학습용 문장 12건 (제목 줄 없이 한 줄에 한 문장, 학습 창에 바로 올림) |
 | [`ch06_class2_hurtful.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch06_class2_hurtful.csv) | 6장 | `[분류: 텍스트]` 클래스 2 `상처주는말` 학습용 문장 12건 (제목 줄 없이 한 줄에 한 문장, 학습 창에 바로 올림) |
-| [`ch06_class_messages.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch06_class_messages.csv) | 6장 | 위 두 파일의 문장 24건을 `문장`·`말투분류` 열로 모은 교사 확인·번역용 원본 (학습 창에 올리지 않음) |
 | [`ch07_school_snacks.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch07_school_snacks.csv) | 7장 | 테이블 `행`과 `열(속성)` 읽기 실습용 간식·식품 영양표 (15행) |
 | [`ch08_class_records.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch08_class_records.csv) | 8장 | `합·최대·최소·평균·표준편차` 블록 및 산점도 시각화용 체력·습관 표 (20행) |
 | [`ch09_dirty_health_data.csv`](https://github.com/JeongJun-Lee/pub_codes_in_books/blob/main/entry-ai/ch09_dirty_health_data.csv) | 9장 | 입력 오타 이상치(`키 1480cm`, `운동 999분`) 정제 실습 표 (16행) |
